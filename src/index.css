@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-family: "Nunito Sans", sans-serif;
+  --font-second-family: "NEXT ART", sans-serif;
+    --breakpoint-smm: 26.375rem; /* 422px */
+    --breakpoint-mdd: 56.125rem; /* 898px */
+    --breakpoint-lgg: 67.75rem; /* 1084px */
+}
